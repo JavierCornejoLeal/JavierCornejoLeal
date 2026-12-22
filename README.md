@@ -12,13 +12,17 @@ Full Stack Developer · Spain
 | [Scrollframe Playground](https://github.com/JavierCornejoLeal/scrollframe-playground) | Explore and compare Scrollframe across HTML, React, Next.js, Angular and Vue. |
 
 
-```text
-Frontend       React, Next.js, TypeScript, Tailwind CSS
-Backend        Node.js, Java, Spring Boot
-AI             MCP, Claude Code, Codex, Gentle-Shell
-Architecture   Hexagonal Architecture, Clean Architecture
-Environment    Neovim, Warp
-```
+<table>
+  <tr>
+    <td>
+      <b>Frontend</b> · React, Next.js, TypeScript, Tailwind CSS<br>
+      <b>Backend</b> · Node.js, Java, Spring Boot<br>
+      <b>AI</b> · MCP, Claude Code, Codex, Gentle-Shell<br>
+      <b>Architecture</b> · Hexagonal Architecture, Clean Architecture<br>
+      <b>Environment</b> · Neovim, Warp
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <img height="155" src="https://github-readme-stats.vercel.app/api?username=JavierCornejoLeal&show_icons=true&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9&icon_color=3fb950&border_color=30363d" alt="GitHub statistics" />
