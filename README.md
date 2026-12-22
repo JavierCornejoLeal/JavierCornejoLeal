@@ -5,12 +5,14 @@ Full Stack Developer · Spain
 
 [Website](https://javiercornejo.vercel.app) · [LinkedIn](https://www.linkedin.com/in/cornejolealjavier/)
 
+## Working on it
 
 | Project | Description |
 | :--- | :--- |
 | [Scrollframe](https://github.com/JavierCornejoLeal/scrollframe) | Turn videos into performant, SEO-friendly scroll-driven experiences. |
 | [Scrollframe Playground](https://github.com/JavierCornejoLeal/scrollframe-playground) | Explore and compare Scrollframe across HTML, React, Next.js, Angular and Vue. |
 
+## Stack
 
 <table>
   <tr>
