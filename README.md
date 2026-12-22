@@ -1,29 +1,30 @@
 
 # Javier Cornejo
 
-**Full Stack Developer**
-
-Software developer focused on building maintainable, scalable and user-centered applications.
-
-Experience developing internal applications at Baleària with React and Java/Spring Boot, alongside modern web applications and open-source projects.
-
-Interested in software architecture, clean code, performance and creative web development.
+Full Stack Developer · Spain
 
 [Website](https://javiercornejo.vercel.app) · [LinkedIn](https://www.linkedin.com/in/cornejolealjavier/)
 
-## Technologies
+## What I'm Building
 
-- **Frontend:** TypeScript, JavaScript, React, Next.js, Astro, Tailwind CSS
-- **Backend:** Java, Spring Boot, Node.js, PHP, Laravel
-- **Databases:** PostgreSQL, MySQL, MariaDB, Supabase
-- **Testing & DevOps:** Playwright, Git, GitHub Actions, Docker, Vercel
-- **Creative Development:** WebGL, GLSL, GSAP, Motion
+| Project | Description |
+| :--- | :--- |
+| [Scrollframe](https://github.com/JavierCornejoLeal/scrollframe) | Turn videos into performant, SEO-friendly scroll-driven experiences. |
+| [Scrollframe Playground](https://github.com/JavierCornejoLeal/scrollframe-playground) | Explore and compare Scrollframe across HTML, React, Next.js, Angular and Vue. |
 
-## Selected Projects
+## Tech Stack
 
-- [Scrollframe](https://github.com/JavierCornejoLeal/scrollframe)
-- [ScrollPlayground](https://github.com/JavierCornejoLeal/scrollplayground)
+```text
+Frontend       React, Next.js, TypeScript, Tailwind CSS
+Backend        Node.js, Java, Spring Boot
+AI             MCP, Claude Code, Codex, Gentle-Shell
+Architecture   Hexagonal Architecture, Clean Architecture
+Environment    Neovim, Warp
+```
 
-## GitHub Statistics
+## GitHub Activity
 
-<img width="340" src="https://github-readme-stats.vercel.app/api?username=JavierCornejoLeal&hide_title=true&hide_rank=true&hide_border=true&theme=transparent" alt="GitHub statistics" />
+<p align="center">
+  <img height="155" src="https://github-readme-stats.vercel.app/api?username=JavierCornejoLeal&show_icons=true&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9&icon_color=3fb950&border_color=30363d" alt="GitHub statistics" />
+  <img height="155" src="https://streak-stats.demolab.com?user=JavierCornejoLeal&background=0d1117&border=30363d&stroke=30363d&ring=3fb950&fire=3fb950&currStreakNum=c9d1d9&sideNums=3fb950&currStreakLabel=3fb950&sideLabels=c9d1d9&dates=8b949e" alt="GitHub contribution streak" />
+</p>
