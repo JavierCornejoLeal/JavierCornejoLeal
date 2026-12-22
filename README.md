@@ -1,37 +1,29 @@
 
-# Hi, I'm Javier Cornejo 👋
+# Javier Cornejo
 
-**Full Stack Developer · Spain**
+**Full Stack Developer**
 
-Software developer focused on building scalable, maintainable and user-centered applications.
+Software developer focused on building maintainable, scalable and user-centered applications.
 
-I have experience developing internal applications at Baleària with React and Java/Spring Boot, as well as building modern web applications and digital products.
+Experience developing internal applications at Baleària with React and Java/Spring Boot, alongside modern web applications and open-source projects.
 
-I'm particularly interested in software architecture, clean code, performance and user experience.
+Interested in software architecture, clean code, performance and creative web development.
 
-[Portfolio](https://javiercornejo.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/cornejolealjavier/)
+[Website](https://javiercornejo.vercel.app) · [LinkedIn](https://www.linkedin.com/in/cornejolealjavier/)
 
-## Tech Stack
+## Technologies
 
-**Frontend**
+- **Frontend:** TypeScript, JavaScript, React, Next.js, Astro, Tailwind CSS
+- **Backend:** Java, Spring Boot, Node.js, PHP, Laravel
+- **Databases:** PostgreSQL, MySQL, MariaDB, Supabase
+- **Testing & DevOps:** Playwright, Git, GitHub Actions, Docker, Vercel
+- **Creative Development:** WebGL, GLSL, GSAP, Motion
 
-[![Frontend](https://skillicons.dev/icons?i=react,ts,js,nextjs,astro,tailwind)](https://skillicons.dev)
+## Selected Projects
 
-**Backend**
-
-[![Backend](https://skillicons.dev/icons?i=java,spring,nodejs,php,laravel)](https://skillicons.dev)
-
-**Databases**
-
-[![Databases](https://skillicons.dev/icons?i=postgres,mysql,supabase)](https://skillicons.dev)
-
-**Tools & DevOps**
-
-[![Tools](https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel,figma)](https://skillicons.dev)
+- [Scrollframe](https://github.com/JavierCornejoLeal/scrollframe)
+- [ScrollPlayground](https://github.com/JavierCornejoLeal/scrollplayground)
 
 ## GitHub Statistics
 
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=JavierCornejoLeal&show_icons=true&theme=transparent&hide_border=true&hide_rank=true" alt="GitHub statistics" />
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JavierCornejoLeal&layout=compact&theme=transparent&hide_border=true&langs_count=6" alt="Most used languages" />
-</p>
+<img width="340" src="https://github-readme-stats.vercel.app/api?username=JavierCornejoLeal&hide_title=true&hide_rank=true&hide_border=true&theme=transparent" alt="GitHub statistics" />
