@@ -22,8 +22,6 @@ Architecture   Hexagonal Architecture, Clean Architecture
 Environment    Neovim, Warp
 ```
 
-## GitHub Activity
-
 <p align="center">
   <img height="155" src="https://github-readme-stats.vercel.app/api?username=JavierCornejoLeal&show_icons=true&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9&icon_color=3fb950&border_color=30363d" alt="GitHub statistics" />
   <img height="155" src="https://streak-stats.demolab.com?user=JavierCornejoLeal&background=0d1117&border=30363d&stroke=30363d&ring=3fb950&fire=3fb950&currStreakNum=c9d1d9&sideNums=3fb950&currStreakLabel=3fb950&sideLabels=c9d1d9&dates=8b949e" alt="GitHub contribution streak" />
