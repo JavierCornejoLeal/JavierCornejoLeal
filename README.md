@@ -14,24 +14,15 @@ Full Stack Developer · Spain
 
 <table>
   <tr>
-    <td width="170"><b>Frontend</b></td>
-    <td>React, Next.js, TypeScript, Tailwind CSS</td>
-  </tr>
-  <tr>
-    <td><b>Backend</b></td>
-    <td>Node.js, Java, Spring Boot</td>
-  </tr>
-  <tr>
-    <td><b>AI</b></td>
-    <td>MCP, Claude Code, Codex, Gentle-Shell</td>
-  </tr>
-  <tr>
-    <td><b>Architecture</b></td>
-    <td>Hexagonal Architecture, Clean Architecture</td>
-  </tr>
-  <tr>
-    <td><b>Environment</b></td>
-    <td>Neovim, Warp</td>
+    <td>
+      <samp>
+        <b>Frontend</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;React, Next.js, TypeScript, Tailwind CSS<br>
+        <b>Backend</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Node.js, Java, Spring Boot<br>
+        <b>AI</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MCP, Claude Code, Codex, Gentle-Shell<br>
+        <b>Architecture</b>&nbsp;&nbsp;&nbsp;Hexagonal Architecture, Clean Architecture<br>
+        <b>Environment</b>&nbsp;&nbsp;&nbsp;&nbsp;Neovim, Warp
+      </samp>
+    </td>
   </tr>
 </table>
 
