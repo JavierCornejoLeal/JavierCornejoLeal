@@ -19,10 +19,14 @@ Full Stack Developer · Spain
     <td>
       <samp>
         <b>Frontend</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;React, Next.js, TypeScript, Tailwind CSS<br>
-        <b>Backend</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Node.js, Java, Spring Boot<br>
+        <b>Backend</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Node.js, Java, Spring Boot, PHP<br>
+        <b>Database</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PostgreSQL, Supabase<br>
+        <b>Design</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Figma, UI Design, Prototyping, Responsive Design<br>
         <b>AI</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MCP, Claude Code, Codex, Gentle-Shell<br>
         <b>Architecture</b>&nbsp;&nbsp;&nbsp;Hexagonal Architecture, Clean Architecture<br>
-        <b>Environment</b>&nbsp;&nbsp;&nbsp;&nbsp;Neovim, Warp
+        <b>DevOps</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Git, GitHub Actions, Vercel<br>
+        <b>Security</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Web Security, OWASP Top 10<br>
+        <b>Environment</b>&nbsp;&nbsp;&nbsp;&nbsp;Neovim, Warp, Postman
       </samp>
     </td>
   </tr>
